@@ -1,0 +1,5 @@
+# SHA256 de los artefactos de la release v1.0.0
+# SHA256 of the v1.0.0 release assets
+#------------------------------------------------------------
+7459efd5d3c2ccebdcab6fe86b077454941c6b5b0dcd57454b4cb661853e72fe  sc_adventure_recommended_win_lin_v1.0.0.zip
+b798e8bb11e8d811c886e1743bc8b76e78509391e6fa1bdde5e8b46f242f29c7  install_adventure_recommended.ps1
